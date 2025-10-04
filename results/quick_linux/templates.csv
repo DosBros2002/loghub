@@ -1,0 +1,62 @@
+ClusterId,Template,Count
+19,Jul 1 07:57:30 combo ftpd[21952]: connection from 202.82.200.188 () at Fri Jul 1 07:57:30 2005,747
+15,Jul 1 00:21:28 combo sshd(pam_unix)[19630]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=60.30.224.116 user=root,251
+7,Jun 17 07:07:00 combo ftpd[29504]: connection from 24.54.76.216 (24-54-76-216.bflony.adelphia.net) at Fri Jun 17 07:07:00 2005,162
+3,Jun 15 02:04:59 combo sshd(pam_unix)[20882]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=220-135-151-1.hinet-ip.hinet.net user=root,121
+1,Jun 14 15:16:01 combo sshd(pam_unix)[19939]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=218.188.2.4,83
+2,Jun 14 15:16:02 combo sshd(pam_unix)[19937]: check pass; user unknown,82
+17,Jul 1 04:05:18 combo su(pam_unix)[20298]: session closed for user cyrus,80
+16,Jul 1 04:05:17 combo su(pam_unix)[20298]: session opened for user cyrus by (uid=0),80
+4,Jun 15 04:06:18 combo su(pam_unix)[21416]: session opened for user cyrus by (uid=0),43
+5,Jun 15 04:06:19 combo su(pam_unix)[21416]: session closed for user cyrus,43
+21,Jul 2 04:15:33 combo sshd(pam_unix)[24588]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=zummit.com,35
+20,Jul 2 04:15:33 combo sshd(pam_unix)[24588]: check pass; user unknown,35
+18,Jul 1 04:05:19 combo logrotate: ALERT exited abnormally with [1],27
+13,Jun 30 20:53:04 combo klogind[19272]: Kerberos authentication failed,23
+37,Jul 27 14:41:57 combo kernel: BIOS-e820: 0000000000000000 - 00000000000a0000 (usable),22
+30,Jul 25 12:09:06 combo named[2306]: notify question section contains no SOA,16
+6,Jun 15 04:06:20 combo logrotate: ALERT exited abnormally with [1],16
+14,Jun 30 20:53:04 combo klogind[19274]: Authentication failed from 163.27.187.39 (163.27.187.39): Software caused connection abort,15
+36,Jul 27 14:41:57 combo kernel: BIOS-provided physical RAM map:,11
+33,Jul 27 14:41:57 combo syslog: syslogd startup succeeded,10
+22,Jul 3 04:07:49 combo cups: cupsd shutdown succeeded,8
+12,Jun 30 20:53:04 combo klogind[19272]: Authentication failed from 163.27.187.39 (163.27.187.39): Permission denied in replay cache code,8
+27,Jul 7 08:09:11 combo udev[12754]: removing device node '/udev/vcsa2',8
+42,Jul 27 14:41:58 combo nfslock: rpc.statd startup succeeded,6
+23,Jul 3 04:08:03 combo syslogd 1.4.1: restart.,5
+41,Jul 27 14:41:57 combo kernel: PID hash table entries: 512 (order 9: 4096 bytes),4
+38,"Jul 27 14:41:57 combo kernel: DMA zone: 4096 pages, LIFO batch:1",4
+31,Jul 25 23:23:13 combo ftpd[26463]: getpeername (ftpd): Transport endpoint is not connected,4
+9,Jun 19 04:08:57 combo cups: cupsd shutdown succeeded,4
+58,Jul 27 14:41:59 combo bluetooth: hcid startup succeeded,4
+48,Jul 27 14:41:58 combo kernel: Intel machine check reporting enabled on CPU#0.,4
+40,Jul 27 14:41:57 combo kernel: Initializing CPU#0,3
+32,Jul 25 23:23:13 combo xinetd[26482]: warning: can't get client address: Connection reset by peer,2
+49,Jul 27 14:41:58 combo random: Initializing random number generator: succeeded,2
+53,Jul 27 14:41:59 combo kernel: PCI: Invalid ACPI-PCI IRQ routing table,2
+29,"Jul 24 02:38:23 combo ftpd[16781]: ANONYMOUS FTP LOGIN FROM 84.102.20.2, (anonymous)",2
+10,Jun 19 04:09:11 combo syslogd 1.4.1: restart.,2
+34,"Jul 27 14:41:57 combo kernel: klogd 1.4.1, log source = /proc/kmsg started.",2
+61,Jul 27 14:42:00 combo kernel: isapnp: No Plug & Play device found,2
+28,Jul 11 11:33:17 combo gdm-binary[2803]: Couldn't authenticate user,1
+26,Jul 7 08:06:15 combo -- root[2421]: ROOT LOGIN ON tty2,1
+8,Jun 18 02:23:10 combo ftpd[31277]: User unknown timed out after 900 seconds at Sat Jun 18 02:23:10 2005,1
+11,Jun 20 04:44:39 combo snmpd[2318]: Received SNMP packet(s) from 67.170.148.126,1
+24,Jul 7 08:06:12 combo gpm[2094]: *** info [mice.c(1766)]:,1
+25,Jul 7 08:06:12 combo gpm[2094]: imps2: Auto-detected intellimouse PS/2,1
+45,Jul 27 14:41:58 combo kernel: Failure registering capabilities with the kernel,1
+44,"Jul 27 14:41:58 combo kernel: There is already a security framework initialized, register_security failed.",1
+43,"Jul 27 14:41:58 combo kernel: Memory: 125312k/129720k available (1540k kernel code, 3860k reserved, 599k data, 144k init, 0k highmem)",1
+39,Jul 27 14:41:57 combo kernel: ACPI disabled because your bios is from 2000 and too old,1
+35,Jul 27 14:41:57 combo kernel: Linux version 2.6.5-1.358 (bhcompile@bugs.build.redhat.com) (gcc version 3.3.3 20040412 (Red Hat Linux 3.3.3-7)) #1 Sat May 8 09:04:50 EDT 2004,1
+50,"Jul 27 14:41:58 combo kernel: PCI: PCI BIOS revision 2.10 entry at 0xfc0ce, last bus=1",1
+46,"Jul 27 14:41:58 combo kernel: Dentry cache hash table entries: 16384 (order: 4, 65536 bytes)",1
+47,"Jul 27 14:41:58 combo kernel: CPU: L1 I cache: 16K, L1 D cache: 16K",1
+52,Jul 27 14:41:58 combo kernel: ACPI: ACPI tables contain no PCI IRQ routing entries,1
+51,Jul 27 14:41:58 combo kernel: Linux Plug and Play Support v0.97 (c) Adam Belay,1
+54,Jul 27 14:41:59 combo kernel: PCI: Using IRQ router PIIX/ICH [8086/2410] at 0000:00:1f.0,1
+55,Jul 27 14:41:59 combo kernel: apm: BIOS version 1.2 Flags 0x03 (Driver version 1.16ac),1
+57,Jul 27 14:41:59 combo hcid[1690]: HCI daemon ver 2.4 started,1
+56,Jul 27 14:41:54 combo sysctl: kernel.core_uses_pid = 1,1
+59,Jul 27 14:41:54 combo network: Setting network parameters: succeeded,1
+60,Jul 27 14:41:59 combo kernel: pci_hotplug: PCI Hot Plug PCI Core version: 0.5,1

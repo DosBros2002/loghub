@@ -1,0 +1,4 @@
+ClusterId,Template,Count
+3,EventID=7 computer=domain_controller,2145
+2,EventID=3 computer=workstation,1248
+1,EventID=23 computer=domain_controller,1065

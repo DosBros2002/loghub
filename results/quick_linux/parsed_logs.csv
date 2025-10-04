@@ -1,0 +1,2001 @@
+LogId,Template,ClusterId
+0,Jun 14 15:16:01 combo sshd(pam_unix)[19939]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=218.188.2.4,1
+1,Jun 14 15:16:02 combo sshd(pam_unix)[19937]: check pass; user unknown,2
+2,Jun 14 <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=218.188.2.4,1
+3,Jun 15 02:04:59 combo sshd(pam_unix)[20882]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=220-135-151-1.hinet-ip.hinet.net user=root,3
+4,Jun 15 02:04:59 combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=220-135-151-1.hinet-ip.hinet.net user=root,3
+5,Jun 15 02:04:59 combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=220-135-151-1.hinet-ip.hinet.net user=root,3
+6,Jun 15 02:04:59 combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=220-135-151-1.hinet-ip.hinet.net user=root,3
+7,Jun 15 02:04:59 combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=220-135-151-1.hinet-ip.hinet.net user=root,3
+8,Jun 15 02:04:59 combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=220-135-151-1.hinet-ip.hinet.net user=root,3
+9,Jun 15 02:04:59 combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=220-135-151-1.hinet-ip.hinet.net user=root,3
+10,Jun 15 02:04:59 combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=220-135-151-1.hinet-ip.hinet.net user=root,3
+11,Jun 15 02:04:59 combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=220-135-151-1.hinet-ip.hinet.net user=root,3
+12,Jun 15 02:04:59 combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=220-135-151-1.hinet-ip.hinet.net user=root,3
+13,Jun 15 04:06:18 combo su(pam_unix)[21416]: session opened for user cyrus by (uid=0),4
+14,Jun 15 04:06:19 combo su(pam_unix)[21416]: session closed for user cyrus,5
+15,Jun 15 04:06:20 combo logrotate: ALERT exited abnormally with [1],6
+16,Jun 15 <*> combo <*> session opened for user <*> by (uid=0),4
+17,Jun 15 <*> combo <*> session closed for user <*>,5
+18,Jun <*> <*> combo <*> check pass; user unknown,2
+19,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=218.188.2.4,1
+20,Jun <*> <*> combo <*> check pass; user unknown,2
+21,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=218.188.2.4,1
+22,Jun <*> <*> combo <*> check pass; user unknown,2
+23,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=218.188.2.4,1
+24,Jun <*> <*> combo <*> check pass; user unknown,2
+25,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=218.188.2.4,1
+26,Jun <*> <*> combo <*> check pass; user unknown,2
+27,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=218.188.2.4,1
+28,Jun <*> <*> combo <*> check pass; user unknown,2
+29,Jun <*> <*> combo <*> check pass; user unknown,2
+30,Jun <*> <*> combo <*> check pass; user unknown,2
+31,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=218.188.2.4,1
+32,Jun <*> <*> combo <*> check pass; user unknown,2
+33,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=218.188.2.4,1
+34,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=218.188.2.4,1
+35,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=218.188.2.4,1
+36,Jun <*> <*> combo <*> check pass; user unknown,2
+37,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=218.188.2.4,1
+38,Jun <*> <*> combo <*> check pass; user unknown,2
+39,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=218.188.2.4,1
+40,Jun <*> <*> combo <*> check pass; user unknown,2
+41,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=218.188.2.4,1
+42,Jun <*> <*> combo <*> check pass; user unknown,2
+43,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+44,Jun <*> <*> combo <*> check pass; user unknown,2
+45,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+46,Jun <*> <*> combo <*> check pass; user unknown,2
+47,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+48,Jun <*> <*> combo <*> check pass; user unknown,2
+49,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+50,Jun <*> <*> combo <*> check pass; user unknown,2
+51,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+52,Jun <*> <*> combo <*> check pass; user unknown,2
+53,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+54,Jun <*> <*> combo <*> check pass; user unknown,2
+55,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+56,Jun <*> <*> combo <*> check pass; user unknown,2
+57,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+58,Jun <*> <*> combo <*> check pass; user unknown,2
+59,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+60,Jun <*> <*> combo <*> check pass; user unknown,2
+61,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+62,Jun <*> <*> combo <*> check pass; user unknown,2
+63,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+64,Jun <*> <*> combo <*> check pass; user unknown,2
+65,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+66,Jun <*> <*> combo <*> check pass; user unknown,2
+67,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+68,Jun <*> <*> combo <*> check pass; user unknown,2
+69,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+70,Jun <*> <*> combo <*> check pass; user unknown,2
+71,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+72,Jun <*> <*> combo <*> session opened for user <*> by (uid=0),4
+73,Jun <*> <*> combo <*> session closed for user <*>,5
+74,Jun <*> <*> combo logrotate: ALERT exited abnormally with [1],6
+75,Jun <*> <*> combo <*> session opened for user <*> by (uid=0),4
+76,Jun <*> <*> combo <*> session closed for user <*>,5
+77,Jun <*> <*> combo <*> session opened for user <*> by (uid=0),4
+78,Jun <*> <*> combo <*> session closed for user <*>,5
+79,Jun <*> <*> combo logrotate: ALERT exited abnormally with [1],6
+80,Jun <*> <*> combo <*> session opened for user <*> by (uid=0),4
+81,Jun <*> <*> combo <*> session closed for user <*>,5
+82,Jun 17 07:07:00 combo ftpd[29504]: connection from 24.54.76.216 (24-54-76-216.bflony.adelphia.net) at Fri Jun 17 07:07:00 2005,7
+83,Jun 17 07:07:00 combo <*> connection from 24.54.76.216 (24-54-76-216.bflony.adelphia.net) at Fri Jun 17 07:07:00 2005,7
+84,Jun 17 07:07:00 combo <*> connection from 24.54.76.216 (24-54-76-216.bflony.adelphia.net) at Fri Jun 17 07:07:00 2005,7
+85,Jun 17 07:07:00 combo <*> connection from 24.54.76.216 (24-54-76-216.bflony.adelphia.net) at Fri Jun 17 07:07:00 2005,7
+86,Jun 17 07:07:00 combo <*> connection from 24.54.76.216 (24-54-76-216.bflony.adelphia.net) at Fri Jun 17 07:07:00 2005,7
+87,Jun 17 07:07:00 combo <*> connection from 24.54.76.216 (24-54-76-216.bflony.adelphia.net) at Fri Jun 17 07:07:00 2005,7
+88,Jun 17 <*> combo <*> connection from 24.54.76.216 (24-54-76-216.bflony.adelphia.net) at Fri Jun 17 <*> 2005,7
+89,Jun 17 <*> combo <*> connection from 24.54.76.216 (24-54-76-216.bflony.adelphia.net) at Fri Jun 17 <*> 2005,7
+90,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+91,Jun <*> <*> combo <*> session opened for user <*> by <*>,4
+92,Jun <*> <*> combo <*> session closed for user <*>,5
+93,Jun 17 <*> combo <*> connection from <*> <*> at Fri Jun 17 <*> 2005,7
+94,Jun 17 <*> combo <*> connection from <*> <*> at Fri Jun 17 <*> 2005,7
+95,Jun 17 <*> combo <*> connection from <*> <*> at Fri Jun 17 <*> 2005,7
+96,Jun 17 <*> combo <*> connection from <*> <*> at Fri Jun 17 <*> 2005,7
+97,Jun 17 <*> combo <*> connection from <*> <*> at Fri Jun 17 <*> 2005,7
+98,Jun 17 <*> combo <*> connection from <*> <*> at Fri Jun 17 <*> 2005,7
+99,Jun 17 <*> combo <*> connection from <*> <*> at Fri Jun 17 <*> 2005,7
+100,Jun <*> <*> combo <*> check pass; user unknown,2
+101,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+102,Jun <*> <*> combo <*> check pass; user unknown,2
+103,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+104,Jun <*> <*> combo <*> check pass; user unknown,2
+105,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+106,Jun <*> <*> combo <*> check pass; user unknown,2
+107,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+108,Jun <*> <*> combo <*> check pass; user unknown,2
+109,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+110,Jun <*> <*> combo <*> check pass; user unknown,2
+111,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+112,Jun <*> <*> combo <*> check pass; user unknown,2
+113,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+114,Jun <*> <*> combo <*> check pass; user unknown,2
+115,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+116,Jun <*> <*> combo <*> check pass; user unknown,2
+117,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+118,Jun <*> <*> combo <*> check pass; user unknown,2
+119,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+120,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+121,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+122,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+123,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+124,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+125,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+126,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+127,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+128,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+129,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+130,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+131,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+132,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+133,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+134,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+135,Jun 18 02:23:10 combo ftpd[31277]: User unknown timed out after 900 seconds at Sat Jun 18 02:23:10 2005,8
+136,Jun <*> <*> combo <*> session opened for user <*> by <*>,4
+137,Jun <*> <*> combo <*> session closed for user <*>,5
+138,Jun <*> <*> combo logrotate: ALERT exited abnormally with [1],6
+139,Jun <*> <*> combo <*> session opened for user <*> by <*>,4
+140,Jun <*> <*> combo <*> session closed for user <*>,5
+141,Jun <*> <*> combo <*> session opened for user <*> by <*>,4
+142,Jun <*> <*> combo <*> session closed for user <*>,5
+143,Jun 19 04:08:57 combo cups: cupsd shutdown succeeded,9
+144,Jun 19 <*> combo cups: cupsd <*> succeeded,9
+145,Jun 19 04:09:11 combo syslogd 1.4.1: restart.,10
+146,Jun <*> <*> combo logrotate: ALERT exited abnormally with [1],6
+147,Jun <*> <*> combo <*> session opened for user <*> by <*>,4
+148,Jun <*> <*> combo <*> session closed for user <*>,5
+149,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+150,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+151,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+152,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+153,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+154,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+155,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+156,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+157,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+158,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+159,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+160,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+161,Jun <*> <*> combo <*> session opened for user <*> by <*>,4
+162,Jun <*> <*> combo <*> session closed for user <*>,5
+163,Jun <*> <*> combo logrotate: ALERT exited abnormally with [1],6
+164,Jun <*> <*> combo <*> session opened for user <*> by <*>,4
+165,Jun <*> <*> combo <*> session closed for user <*>,5
+166,Jun 20 04:44:39 combo snmpd[2318]: Received SNMP packet(s) from 67.170.148.126,11
+167,Jun <*> <*> combo <*> check pass; user unknown,2
+168,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+169,Jun <*> <*> combo <*> check pass; user unknown,2
+170,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+171,Jun <*> <*> combo <*> check pass; user unknown,2
+172,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+173,Jun <*> <*> combo <*> check pass; user unknown,2
+174,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+175,Jun <*> <*> combo <*> check pass; user unknown,2
+176,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+177,Jun <*> <*> combo <*> check pass; user unknown,2
+178,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+179,Jun <*> <*> combo <*> check pass; user unknown,2
+180,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+181,Jun <*> <*> combo <*> check pass; user unknown,2
+182,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+183,Jun <*> <*> combo <*> check pass; user unknown,2
+184,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+185,Jun <*> <*> combo <*> check pass; user unknown,2
+186,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+187,Jun <*> <*> combo <*> session opened for user <*> by <*>,4
+188,Jun <*> <*> combo <*> session closed for user <*>,5
+189,Jun <*> <*> combo logrotate: ALERT exited abnormally with [1],6
+190,Jun <*> <*> combo <*> session opened for user <*> by <*>,4
+191,Jun <*> <*> combo <*> session closed for user <*>,5
+192,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+193,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+194,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+195,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+196,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+197,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+198,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+199,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+200,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+201,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+202,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+203,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+204,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+205,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+206,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+207,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+208,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+209,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+210,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+211,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+212,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+213,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+214,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+215,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+216,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+217,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+218,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+219,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+220,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+221,Jun <*> <*> combo <*> session opened for user <*> by <*>,4
+222,Jun <*> <*> combo <*> session closed for user <*>,5
+223,Jun <*> <*> combo logrotate: ALERT exited abnormally with [1],6
+224,Jun <*> <*> combo <*> session opened for user <*> by <*>,4
+225,Jun <*> <*> combo <*> session closed for user <*>,5
+226,Jun <*> <*> combo <*> check pass; user unknown,2
+227,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+228,Jun <*> <*> combo <*> check pass; user unknown,2
+229,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+230,Jun <*> <*> combo <*> check pass; user unknown,2
+231,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+232,Jun <*> <*> combo <*> check pass; user unknown,2
+233,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+234,Jun <*> <*> combo <*> check pass; user unknown,2
+235,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+236,Jun <*> <*> combo <*> check pass; user unknown,2
+237,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+238,Jun <*> <*> combo <*> check pass; user unknown,2
+239,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+240,Jun <*> <*> combo <*> check pass; user unknown,2
+241,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+242,Jun <*> <*> combo <*> check pass; user unknown,2
+243,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+244,Jun <*> <*> combo <*> check pass; user unknown,2
+245,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+246,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+247,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+248,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+249,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+250,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+251,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+252,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+253,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+254,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+255,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+256,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+257,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+258,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+259,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+260,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+261,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+262,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+263,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+264,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+265,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+266,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+267,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+268,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+269,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+270,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+271,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+272,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+273,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+274,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+275,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+276,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+277,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+278,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+279,Jun <*> <*> combo <*> check pass; user unknown,2
+280,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+281,Jun <*> <*> combo <*> session opened for user <*> by <*>,4
+282,Jun <*> <*> combo <*> session closed for user <*>,5
+283,Jun <*> <*> combo logrotate: ALERT exited abnormally with [1],6
+284,Jun <*> <*> combo <*> session opened for user <*> by <*>,4
+285,Jun <*> <*> combo <*> session closed for user <*>,5
+286,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+287,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+288,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+289,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+290,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+291,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+292,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+293,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+294,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+295,Jun <*> <*> combo <*> session opened for user <*> by <*>,4
+296,Jun <*> <*> combo <*> session closed for user <*>,5
+297,Jun <*> <*> combo logrotate: ALERT exited abnormally with [1],6
+298,Jun <*> <*> combo <*> session opened for user <*> by <*>,4
+299,Jun <*> <*> combo <*> session closed for user <*>,5
+300,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+301,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+302,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+303,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+304,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+305,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+306,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+307,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+308,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+309,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+310,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+311,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+312,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+313,Jun <*> <*> combo <*> session opened for user <*> by <*>,4
+314,Jun <*> <*> combo <*> session closed for user <*>,5
+315,Jun <*> <*> combo logrotate: ALERT exited abnormally with [1],6
+316,Jun <*> <*> combo <*> session opened for user <*> by <*>,4
+317,Jun <*> <*> combo <*> session closed for user <*>,5
+318,Jun <*> <*> combo <*> check pass; user unknown,2
+319,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+320,Jun <*> <*> combo <*> check pass; user unknown,2
+321,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+322,Jun <*> <*> combo <*> check pass; user unknown,2
+323,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+324,Jun <*> <*> combo <*> check pass; user unknown,2
+325,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+326,Jun <*> <*> combo <*> check pass; user unknown,2
+327,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+328,Jun <*> <*> combo <*> check pass; user unknown,2
+329,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+330,Jun <*> <*> combo <*> check pass; user unknown,2
+331,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+332,Jun <*> <*> combo <*> check pass; user unknown,2
+333,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+334,Jun <*> <*> combo <*> check pass; user unknown,2
+335,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+336,Jun <*> <*> combo <*> check pass; user unknown,2
+337,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+338,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+339,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+340,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+341,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+342,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+343,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+344,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+345,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+346,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+347,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+348,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+349,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+350,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+351,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+352,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+353,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+354,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+355,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+356,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+357,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+358,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+359,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+360,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+361,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+362,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+363,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+364,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+365,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+366,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+367,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+368,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+369,Jun <*> <*> combo <*> session opened for user <*> by <*>,4
+370,Jun <*> <*> combo <*> session closed for user <*>,5
+371,Jun <*> <*> combo cups: cupsd <*> succeeded,9
+372,Jun <*> <*> combo cups: cupsd <*> succeeded,9
+373,Jun <*> <*> combo syslogd 1.4.1: restart.,10
+374,Jun <*> <*> combo logrotate: ALERT exited abnormally with [1],6
+375,Jun <*> <*> combo <*> session opened for user <*> by <*>,4
+376,Jun <*> <*> combo <*> session closed for user <*>,5
+377,Jun <*> <*> combo <*> session opened for user <*> by <*>,4
+378,Jun <*> <*> combo <*> session closed for user <*>,5
+379,Jun <*> <*> combo logrotate: ALERT exited abnormally with [1],6
+380,Jun <*> <*> combo <*> session opened for user <*> by <*>,4
+381,Jun <*> <*> combo <*> session closed for user <*>,5
+382,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+383,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+384,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+385,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+386,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+387,Jun <*> <*> combo <*> session opened for user <*> by <*>,4
+388,Jun <*> <*> combo <*> session closed for user <*>,5
+389,Jun <*> <*> combo logrotate: ALERT exited abnormally with [1],6
+390,Jun <*> <*> combo <*> session opened for user <*> by <*>,4
+391,Jun <*> <*> combo <*> session closed for user <*>,5
+392,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+393,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+394,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+395,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+396,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+397,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+398,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+399,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+400,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+401,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+402,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+403,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+404,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+405,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+406,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+407,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+408,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+409,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+410,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+411,Jun <*> <*> combo <*> check pass; user unknown,2
+412,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+413,Jun <*> <*> combo <*> check pass; user unknown,2
+414,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+415,Jun <*> <*> combo <*> check pass; user unknown,2
+416,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+417,Jun <*> <*> combo <*> check pass; user unknown,2
+418,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+419,Jun <*> <*> combo <*> check pass; user unknown,2
+420,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+421,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+422,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+423,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+424,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+425,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+426,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+427,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+428,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+429,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+430,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+431,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+432,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+433,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+434,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+435,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+436,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+437,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+438,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+439,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+440,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+441,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+442,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+443,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+444,Jun <*> <*> combo <*> session opened for user <*> by <*>,4
+445,Jun <*> <*> combo <*> session closed for user <*>,5
+446,Jun <*> <*> combo logrotate: ALERT exited abnormally with [1],6
+447,Jun <*> <*> combo <*> session opened for user <*> by <*>,4
+448,Jun <*> <*> combo <*> session closed for user <*>,5
+449,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+450,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+451,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+452,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+453,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+454,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+455,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+456,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+457,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+458,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+459,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+460,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+461,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+462,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+463,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+464,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+465,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+466,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+467,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+468,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+469,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+470,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+471,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+472,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+473,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+474,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+475,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+476,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+477,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+478,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+479,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+480,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+481,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+482,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+483,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+484,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+485,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+486,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+487,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+488,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+489,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+490,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+491,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+492,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+493,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+494,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+495,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+496,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+497,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+498,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+499,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+500,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+501,Jun <*> <*> combo <*> connection from <*> <*> at <*> Jun <*> <*> 2005,7
+502,Jun <*> <*> combo <*> session opened for user <*> by <*>,4
+503,Jun <*> <*> combo <*> session closed for user <*>,5
+504,Jun <*> <*> combo logrotate: ALERT exited abnormally with [1],6
+505,Jun <*> <*> combo <*> session opened for user <*> by <*>,4
+506,Jun <*> <*> combo <*> session closed for user <*>,5
+507,Jun <*> <*> combo <*> check pass; user unknown,2
+508,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+509,Jun <*> <*> combo <*> check pass; user unknown,2
+510,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+511,Jun <*> <*> combo <*> check pass; user unknown,2
+512,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+513,Jun <*> <*> combo <*> check pass; user unknown,2
+514,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+515,Jun <*> <*> combo <*> check pass; user unknown,2
+516,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+517,Jun <*> <*> combo <*> check pass; user unknown,2
+518,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+519,Jun <*> <*> combo <*> check pass; user unknown,2
+520,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+521,Jun <*> <*> combo <*> check pass; user unknown,2
+522,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,1
+523,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+524,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+525,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+526,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+527,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+528,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+529,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+530,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+531,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+532,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+533,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+534,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+535,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+536,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+537,Jun <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,3
+538,Jun 30 20:53:04 combo klogind[19272]: Authentication failed from 163.27.187.39 (163.27.187.39): Permission denied in replay cache code,12
+539,Jun 30 20:53:04 combo klogind[19272]: Kerberos authentication failed,13
+540,Jun 30 20:53:04 combo <*> Authentication failed from 163.27.187.39 (163.27.187.39): Permission denied in replay cache code,12
+541,Jun 30 20:53:04 combo <*> Kerberos authentication failed,13
+542,Jun 30 20:53:04 combo <*> Authentication failed from 163.27.187.39 (163.27.187.39): Permission denied in replay cache code,12
+543,Jun 30 20:53:04 combo <*> Kerberos authentication failed,13
+544,Jun 30 20:53:04 combo <*> Authentication failed from 163.27.187.39 (163.27.187.39): Permission denied in replay cache code,12
+545,Jun 30 20:53:04 combo <*> Kerberos authentication failed,13
+546,Jun 30 20:53:04 combo <*> Authentication failed from 163.27.187.39 (163.27.187.39): Permission denied in replay cache code,12
+547,Jun 30 20:53:04 combo <*> Kerberos authentication failed,13
+548,Jun 30 20:53:04 combo <*> Authentication failed from 163.27.187.39 (163.27.187.39): Permission denied in replay cache code,12
+549,Jun 30 20:53:04 combo <*> Kerberos authentication failed,13
+550,Jun 30 20:53:04 combo <*> Authentication failed from 163.27.187.39 (163.27.187.39): Permission denied in replay cache code,12
+551,Jun 30 20:53:04 combo <*> Authentication failed from 163.27.187.39 (163.27.187.39): Permission denied in replay cache code,12
+552,Jun 30 20:53:04 combo klogind[19274]: Authentication failed from 163.27.187.39 (163.27.187.39): Software caused connection abort,14
+553,Jun 30 20:53:04 combo <*> Kerberos authentication failed,13
+554,Jun 30 20:53:04 combo <*> Kerberos authentication failed,13
+555,Jun 30 20:53:04 combo <*> Kerberos authentication failed,13
+556,Jun 30 <*> combo <*> Authentication failed from 163.27.187.39 (163.27.187.39): Software caused connection abort,14
+557,Jun 30 <*> combo <*> Kerberos authentication failed,13
+558,Jun 30 <*> combo <*> Authentication failed from 163.27.187.39 (163.27.187.39): Software caused connection abort,14
+559,Jun 30 <*> combo <*> Kerberos authentication failed,13
+560,Jun 30 <*> combo <*> Authentication failed from 163.27.187.39 (163.27.187.39): Software caused connection abort,14
+561,Jun 30 <*> combo <*> Kerberos authentication failed,13
+562,Jun 30 <*> combo <*> Authentication failed from 163.27.187.39 (163.27.187.39): Software caused connection abort,14
+563,Jun 30 <*> combo <*> Kerberos authentication failed,13
+564,Jun 30 <*> combo <*> Authentication failed from 163.27.187.39 (163.27.187.39): Software caused connection abort,14
+565,Jun 30 <*> combo <*> Kerberos authentication failed,13
+566,Jun 30 <*> combo <*> Authentication failed from 163.27.187.39 (163.27.187.39): Software caused connection abort,14
+567,Jun 30 <*> combo <*> Kerberos authentication failed,13
+568,Jun 30 <*> combo <*> Authentication failed from 163.27.187.39 (163.27.187.39): Software caused connection abort,14
+569,Jun 30 <*> combo <*> Kerberos authentication failed,13
+570,Jun 30 <*> combo <*> Authentication failed from 163.27.187.39 (163.27.187.39): Software caused connection abort,14
+571,Jun 30 <*> combo <*> Kerberos authentication failed,13
+572,Jun 30 <*> combo <*> Authentication failed from 163.27.187.39 (163.27.187.39): Software caused connection abort,14
+573,Jun 30 <*> combo <*> Authentication failed from 163.27.187.39 (163.27.187.39): Software caused connection abort,14
+574,Jun 30 <*> combo <*> Authentication failed from 163.27.187.39 (163.27.187.39): Software caused connection abort,14
+575,Jun 30 <*> combo <*> Kerberos authentication failed,13
+576,Jun 30 <*> combo <*> Authentication failed from 163.27.187.39 (163.27.187.39): Software caused connection abort,14
+577,Jun 30 <*> combo <*> Kerberos authentication failed,13
+578,Jun 30 <*> combo <*> Authentication failed from 163.27.187.39 (163.27.187.39): Software caused connection abort,14
+579,Jun 30 <*> combo <*> Authentication failed from 163.27.187.39 (163.27.187.39): Software caused connection abort,14
+580,Jun 30 <*> combo <*> Kerberos authentication failed,13
+581,Jun 30 <*> combo <*> Kerberos authentication failed,13
+582,Jun 30 <*> combo <*> Kerberos authentication failed,13
+583,Jun 30 <*> combo <*> Kerberos authentication failed,13
+584,Jun <*> <*> combo <*> session opened for user <*> by <*>,4
+585,Jun <*> <*> combo <*> session opened for user <*> by <*>,4
+586,Jun <*> <*> combo <*> session opened for user <*> by <*>,4
+587,Jun <*> <*> combo <*> session opened for user <*> by <*>,4
+588,Jun <*> <*> combo <*> session opened for user <*> by <*>,4
+589,Jun <*> <*> combo <*> session opened for user <*> by <*>,4
+590,Jun <*> <*> combo <*> session opened for user <*> by <*>,4
+591,Jun <*> <*> combo <*> session opened for user <*> by <*>,4
+592,Jun <*> <*> combo <*> session closed for user <*>,5
+593,Jun <*> <*> combo <*> session closed for user <*>,5
+594,Jun <*> <*> combo <*> session opened for user <*> by <*>,4
+595,Jun <*> <*> combo <*> session opened for user <*> by <*>,4
+596,Jun <*> <*> combo <*> session closed for user <*>,5
+597,Jun <*> <*> combo <*> session closed for user <*>,5
+598,Jun <*> <*> combo <*> session closed for user <*>,5
+599,Jun <*> <*> combo <*> session closed for user <*>,5
+600,Jun <*> <*> combo <*> session closed for user <*>,5
+601,Jun <*> <*> combo <*> session closed for user <*>,5
+602,Jun <*> <*> combo <*> session closed for user <*>,5
+603,Jun <*> <*> combo <*> session closed for user <*>,5
+604,Jul 1 00:21:28 combo sshd(pam_unix)[19630]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=60.30.224.116 user=root,15
+605,Jul 1 00:21:28 combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=60.30.224.116 user=root,15
+606,Jul 1 <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=60.30.224.116 user=root,15
+607,Jul 1 <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=60.30.224.116 user=root,15
+608,Jul 1 <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=60.30.224.116 user=root,15
+609,Jul 1 <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=60.30.224.116 user=root,15
+610,Jul 1 <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=60.30.224.116 user=root,15
+611,Jul 1 <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=60.30.224.116 user=root,15
+612,Jul 1 <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=60.30.224.116 user=root,15
+613,Jul 1 <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=60.30.224.116 user=root,15
+614,Jul 1 04:05:17 combo su(pam_unix)[20298]: session opened for user cyrus by (uid=0),16
+615,Jul 1 04:05:18 combo su(pam_unix)[20298]: session closed for user cyrus,17
+616,Jul 1 04:05:19 combo logrotate: ALERT exited abnormally with [1],18
+617,Jul 1 <*> combo <*> session opened for user <*> by (uid=0),16
+618,Jul 1 <*> combo <*> session closed for user <*>,17
+619,Jul 1 <*> combo <*> session opened for user <*> by <*>,16
+620,Jul 1 <*> combo <*> session closed for user <*>,17
+621,Jul 1 <*> combo <*> session opened for user <*> by <*>,16
+622,Jul 1 <*> combo <*> session closed for user <*>,17
+623,Jul 1 <*> combo <*> session opened for user <*> by <*>,16
+624,Jul 1 <*> combo <*> session closed for user <*>,17
+625,Jul 1 <*> combo <*> session opened for user <*> by <*>,16
+626,Jul 1 <*> combo <*> session closed for user <*>,17
+627,Jul 1 07:57:30 combo ftpd[21952]: connection from 202.82.200.188 () at Fri Jul 1 07:57:30 2005,19
+628,Jul 1 07:57:30 combo <*> connection from 202.82.200.188 () at Fri Jul 1 07:57:30 2005,19
+629,Jul 1 07:57:30 combo <*> connection from 202.82.200.188 () at Fri Jul 1 07:57:30 2005,19
+630,Jul 1 07:57:30 combo <*> connection from 202.82.200.188 () at Fri Jul 1 07:57:30 2005,19
+631,Jul 1 07:57:30 combo <*> connection from 202.82.200.188 () at Fri Jul 1 07:57:30 2005,19
+632,Jul 1 07:57:30 combo <*> connection from 202.82.200.188 () at Fri Jul 1 07:57:30 2005,19
+633,Jul 1 07:57:30 combo <*> connection from 202.82.200.188 () at Fri Jul 1 07:57:30 2005,19
+634,Jul 1 07:57:30 combo <*> connection from 202.82.200.188 () at Fri Jul 1 07:57:30 2005,19
+635,Jul 1 07:57:30 combo <*> connection from 202.82.200.188 () at Fri Jul 1 07:57:30 2005,19
+636,Jul 1 07:57:30 combo <*> connection from 202.82.200.188 () at Fri Jul 1 07:57:30 2005,19
+637,Jul 1 07:57:30 combo <*> connection from 202.82.200.188 () at Fri Jul 1 07:57:30 2005,19
+638,Jul 1 07:57:30 combo <*> connection from 202.82.200.188 () at Fri Jul 1 07:57:30 2005,19
+639,Jul 1 07:57:30 combo <*> connection from 202.82.200.188 () at Fri Jul 1 07:57:30 2005,19
+640,Jul 1 07:57:30 combo <*> connection from 202.82.200.188 () at Fri Jul 1 07:57:30 2005,19
+641,Jul 1 07:57:30 combo <*> connection from 202.82.200.188 () at Fri Jul 1 07:57:30 2005,19
+642,Jul 1 07:57:30 combo <*> connection from 202.82.200.188 () at Fri Jul 1 07:57:30 2005,19
+643,Jul 1 07:57:30 combo <*> connection from 202.82.200.188 () at Fri Jul 1 07:57:30 2005,19
+644,Jul 1 07:57:30 combo <*> connection from 202.82.200.188 () at Fri Jul 1 07:57:30 2005,19
+645,Jul 1 07:57:30 combo <*> connection from 202.82.200.188 () at Fri Jul 1 07:57:30 2005,19
+646,Jul 1 07:57:30 combo <*> connection from 202.82.200.188 () at Fri Jul 1 07:57:30 2005,19
+647,Jul 1 07:57:30 combo <*> connection from 202.82.200.188 () at Fri Jul 1 07:57:30 2005,19
+648,Jul 1 07:57:30 combo <*> connection from 202.82.200.188 () at Fri Jul 1 07:57:30 2005,19
+649,Jul 1 07:57:30 combo <*> connection from 202.82.200.188 () at Fri Jul 1 07:57:30 2005,19
+650,Jul 1 <*> combo <*> session opened for user <*> by <*>,16
+651,Jul 1 <*> combo <*> session opened for user <*> by <*>,16
+652,Jul 1 <*> combo <*> session closed for user <*>,17
+653,Jul 1 <*> combo <*> session opened for user <*> by <*>,16
+654,Jul 1 <*> combo <*> session closed for user <*>,17
+655,Jul 1 <*> combo <*> session opened for user <*> by <*>,16
+656,Jul 1 <*> combo <*> session closed for user <*>,17
+657,Jul 1 <*> combo <*> session closed for user <*>,17
+658,Jul 1 <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> user=root,15
+659,Jul 1 <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> user=root,15
+660,Jul 1 <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> user=root,15
+661,Jul 1 <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> user=root,15
+662,Jul 1 <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> user=root,15
+663,Jul 1 <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> user=root,15
+664,Jul 1 <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> user=root,15
+665,Jul 1 <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> user=root,15
+666,Jul 1 <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> user=root,15
+667,Jul 1 <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> user=root,15
+668,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+669,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+670,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+671,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+672,Jul <*> <*> combo <*> session closed for user <*>,17
+673,Jul <*> <*> combo <*> session closed for user <*>,17
+674,Jul <*> <*> combo <*> session closed for user <*>,17
+675,Jul <*> <*> combo <*> session closed for user <*>,17
+676,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+677,Jul <*> <*> combo <*> session closed for user <*>,17
+678,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+679,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+680,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+681,Jul <*> <*> combo <*> session closed for user <*>,17
+682,Jul <*> <*> combo <*> session closed for user <*>,17
+683,Jul <*> <*> combo <*> session closed for user <*>,17
+684,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+685,Jul <*> <*> combo <*> session closed for user <*>,17
+686,Jul <*> <*> combo logrotate: ALERT exited abnormally with [1],18
+687,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+688,Jul <*> <*> combo <*> session closed for user <*>,17
+689,Jul 2 04:15:33 combo sshd(pam_unix)[24588]: check pass; user unknown,20
+690,Jul 2 04:15:33 combo sshd(pam_unix)[24588]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=zummit.com,21
+691,Jul 2 04:15:33 combo <*> check pass; user unknown,20
+692,Jul 2 04:15:33 combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=zummit.com,21
+693,Jul 2 04:15:33 combo <*> check pass; user unknown,20
+694,Jul 2 04:15:33 combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=zummit.com,21
+695,Jul 2 <*> combo <*> check pass; user unknown,20
+696,Jul 2 <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=zummit.com,21
+697,Jul 2 <*> combo <*> check pass; user unknown,20
+698,Jul 2 <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=zummit.com,21
+699,Jul 2 <*> combo <*> check pass; user unknown,20
+700,Jul 2 <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=zummit.com,21
+701,Jul 2 <*> combo <*> check pass; user unknown,20
+702,Jul 2 <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=zummit.com,21
+703,Jul 2 <*> combo <*> check pass; user unknown,20
+704,Jul 2 <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=zummit.com,21
+705,Jul 2 <*> combo <*> check pass; user unknown,20
+706,Jul 2 <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=zummit.com,21
+707,Jul 2 <*> combo <*> check pass; user unknown,20
+708,Jul 2 <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=zummit.com,21
+709,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+710,Jul <*> <*> combo <*> session closed for user <*>,17
+711,Jul 3 04:07:49 combo cups: cupsd shutdown succeeded,22
+712,Jul 3 <*> combo cups: cupsd <*> succeeded,22
+713,Jul 3 04:08:03 combo syslogd 1.4.1: restart.,23
+714,Jul <*> <*> combo logrotate: ALERT exited abnormally with [1],18
+715,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+716,Jul <*> <*> combo <*> session closed for user <*>,17
+717,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+718,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+719,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+720,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+721,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+722,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+723,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+724,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+725,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+726,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+727,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+728,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+729,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+730,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+731,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+732,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+733,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+734,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+735,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+736,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+737,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+738,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+739,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+740,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+741,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+742,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+743,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+744,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+745,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+746,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+747,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+748,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+749,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+750,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+751,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+752,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+753,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+754,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+755,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+756,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+757,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+758,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+759,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+760,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+761,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+762,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+763,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+764,Jul <*> <*> combo <*> session closed for user <*>,17
+765,Jul <*> <*> combo logrotate: ALERT exited abnormally with [1],18
+766,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+767,Jul <*> <*> combo <*> session closed for user <*>,17
+768,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> user=root,15
+769,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> user=root,15
+770,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> user=root,15
+771,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+772,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+773,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+774,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+775,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+776,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+777,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+778,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+779,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+780,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+781,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+782,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+783,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+784,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+785,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+786,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+787,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+788,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+789,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+790,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+791,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+792,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+793,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+794,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> user=root,15
+795,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> user=root,15
+796,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> user=root,15
+797,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> user=root,15
+798,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> user=root,15
+799,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> user=root,15
+800,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> user=root,15
+801,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> user=root,15
+802,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> user=root,15
+803,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> user=root,15
+804,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> user=root,15
+805,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> user=root,15
+806,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> user=root,15
+807,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+808,Jul <*> <*> combo <*> session closed for user <*>,17
+809,Jul <*> <*> combo logrotate: ALERT exited abnormally with [1],18
+810,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+811,Jul <*> <*> combo <*> session closed for user <*>,17
+812,Jul <*> <*> combo <*> check pass; user unknown,20
+813,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,21
+814,Jul <*> <*> combo <*> check pass; user unknown,20
+815,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,21
+816,Jul <*> <*> combo <*> check pass; user unknown,20
+817,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,21
+818,Jul <*> <*> combo <*> check pass; user unknown,20
+819,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,21
+820,Jul <*> <*> combo <*> check pass; user unknown,20
+821,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,21
+822,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+823,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+824,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+825,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+826,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+827,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+828,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+829,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+830,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+831,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+832,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+833,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+834,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+835,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+836,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+837,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+838,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+839,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+840,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+841,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+842,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+843,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+844,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+845,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> user=root,15
+846,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> user=root,15
+847,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> user=root,15
+848,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> user=root,15
+849,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> user=root,15
+850,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+851,Jul <*> <*> combo <*> session closed for user <*>,17
+852,Jul <*> <*> combo logrotate: ALERT exited abnormally with [1],18
+853,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+854,Jul <*> <*> combo <*> session closed for user <*>,17
+855,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+856,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+857,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+858,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+859,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+860,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+861,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+862,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+863,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+864,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+865,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+866,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+867,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+868,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+869,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+870,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+871,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+872,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+873,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+874,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+875,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+876,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+877,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+878,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+879,Jul <*> <*> combo <*> session closed for user <*>,17
+880,Jul <*> <*> combo logrotate: ALERT exited abnormally with [1],18
+881,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+882,Jul <*> <*> combo <*> session closed for user <*>,17
+883,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+884,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+885,Jul <*> <*> combo <*> session closed for user <*>,17
+886,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+887,Jul <*> <*> combo <*> session closed for user <*>,17
+888,Jul <*> <*> combo <*> session closed for user <*>,17
+889,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+890,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+891,Jul <*> <*> combo <*> session closed for user <*>,17
+892,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+893,Jul <*> <*> combo <*> session closed for user <*>,17
+894,Jul <*> <*> combo <*> session closed for user <*>,17
+895,Jul 7 08:06:12 combo gpm[2094]: *** info [mice.c(1766)]:,24
+896,Jul 7 08:06:12 combo gpm[2094]: imps2: Auto-detected intellimouse PS/2,25
+897,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+898,Jul 7 08:06:15 combo -- root[2421]: ROOT LOGIN ON tty2,26
+899,Jul <*> <*> combo <*> session closed for user <*>,17
+900,Jul 7 08:09:11 combo udev[12754]: removing device node '/udev/vcsa2',27
+901,Jul 7 08:09:11 combo <*> removing device node <*>,27
+902,Jul 7 08:09:11 combo <*> <*> device node <*>,27
+903,Jul 7 08:09:11 combo <*> <*> device node <*>,27
+904,Jul 7 08:09:11 combo <*> <*> device node <*>,27
+905,Jul 7 08:09:11 combo <*> <*> device node <*>,27
+906,Jul 7 08:09:11 combo <*> <*> device node <*>,27
+907,Jul 7 08:09:11 combo <*> <*> device node <*>,27
+908,Jul <*> <*> combo <*> check pass; user unknown,20
+909,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,21
+910,Jul <*> <*> combo <*> check pass; user unknown,20
+911,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,21
+912,Jul <*> <*> combo <*> check pass; user unknown,20
+913,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,21
+914,Jul <*> <*> combo <*> check pass; user unknown,20
+915,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*>,21
+916,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+917,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+918,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+919,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+920,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+921,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+922,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+923,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+924,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+925,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+926,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+927,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+928,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+929,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+930,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+931,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+932,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+933,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+934,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+935,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+936,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+937,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+938,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+939,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+940,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+941,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+942,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+943,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+944,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+945,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+946,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+947,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+948,Jul <*> <*> combo <*> session closed for user <*>,17
+949,Jul <*> <*> combo logrotate: ALERT exited abnormally with [1],18
+950,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+951,Jul <*> <*> combo <*> session closed for user <*>,17
+952,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+953,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+954,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+955,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+956,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+957,Jul <*> <*> combo <*> session closed for user <*>,17
+958,Jul <*> <*> combo logrotate: ALERT exited abnormally with [1],18
+959,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+960,Jul <*> <*> combo <*> session closed for user <*>,17
+961,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+962,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+963,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+964,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+965,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+966,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+967,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+968,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+969,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+970,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+971,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+972,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+973,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+974,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+975,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+976,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+977,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+978,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+979,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+980,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+981,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+982,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+983,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+984,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+985,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+986,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+987,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+988,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+989,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+990,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+991,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+992,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+993,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+994,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+995,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+996,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+997,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+998,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+999,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1000,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1001,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1002,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1003,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1004,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1005,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1006,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1007,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1008,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1009,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1010,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1011,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1012,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1013,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1014,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1015,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1016,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1017,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1018,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1019,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1020,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1021,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1022,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1023,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1024,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1025,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1026,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1027,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1028,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1029,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1030,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1031,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1032,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1033,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1034,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1035,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1036,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1037,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1038,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1039,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1040,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1041,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1042,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1043,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1044,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1045,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1046,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1047,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1048,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1049,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1050,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1051,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1052,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1053,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1054,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1055,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1056,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1057,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1058,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1059,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1060,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1061,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1062,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1063,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1064,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1065,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1066,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1067,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1068,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1069,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1070,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1071,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1072,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1073,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1074,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1075,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1076,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1077,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1078,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1079,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1080,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1081,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+1082,Jul <*> <*> combo <*> session closed for user <*>,17
+1083,Jul <*> <*> combo cups: cupsd <*> succeeded,22
+1084,Jul <*> <*> combo cups: cupsd <*> succeeded,22
+1085,Jul <*> <*> combo syslogd 1.4.1: restart.,23
+1086,Jul <*> <*> combo logrotate: ALERT exited abnormally with [1],18
+1087,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+1088,Jul <*> <*> combo <*> session closed for user <*>,17
+1089,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1090,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1091,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1092,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1093,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1094,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1095,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1096,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1097,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1098,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1099,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1100,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1101,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1102,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1103,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1104,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1105,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1106,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1107,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1108,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1109,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1110,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1111,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1112,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1113,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1114,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1115,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1116,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1117,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1118,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1119,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1120,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1121,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1122,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1123,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1124,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1125,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1126,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1127,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1128,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1129,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1130,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1131,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1132,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1133,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1134,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1135,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1136,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1137,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1138,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1139,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1140,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1141,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1142,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1143,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1144,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1145,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1146,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1147,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1148,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1149,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1150,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1151,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1152,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1153,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1154,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1155,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1156,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1157,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1158,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1159,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1160,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1161,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1162,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1163,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1164,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1165,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1166,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1167,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1168,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1169,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1170,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1171,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1172,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1173,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1174,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1175,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1176,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1177,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1178,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1179,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1180,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1181,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1182,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1183,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1184,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1185,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1186,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1187,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1188,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1189,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1190,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1191,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1192,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1193,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1194,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1195,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1196,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1197,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1198,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1199,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1200,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1201,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1202,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1203,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1204,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1205,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1206,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1207,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1208,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1209,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1210,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1211,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1212,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1213,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1214,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1215,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1216,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1217,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1218,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1219,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1220,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1221,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1222,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1223,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1224,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1225,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1226,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1227,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1228,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1229,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1230,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1231,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1232,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1233,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1234,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1235,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+1236,Jul <*> <*> combo <*> session closed for user <*>,17
+1237,Jul <*> <*> combo logrotate: ALERT exited abnormally with [1],18
+1238,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+1239,Jul <*> <*> combo <*> session closed for user <*>,17
+1240,Jul <*> <*> combo <*> check pass; user unknown,20
+1241,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 <*> ruser= <*>,21
+1242,Jul 11 11:33:17 combo gdm-binary[2803]: Couldn't authenticate user,28
+1243,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1244,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1245,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1246,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1247,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1248,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1249,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1250,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1251,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1252,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1253,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+1254,Jul <*> <*> combo <*> session closed for user <*>,17
+1255,Jul <*> <*> combo logrotate: ALERT exited abnormally with [1],18
+1256,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+1257,Jul <*> <*> combo <*> session closed for user <*>,17
+1258,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1259,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1260,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1261,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1262,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1263,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1264,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1265,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1266,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1267,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1268,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+1269,Jul <*> <*> combo <*> session closed for user <*>,17
+1270,Jul <*> <*> combo logrotate: ALERT exited abnormally with [1],18
+1271,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+1272,Jul <*> <*> combo <*> session closed for user <*>,17
+1273,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+1274,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+1275,Jul <*> <*> combo <*> session closed for user <*>,17
+1276,Jul <*> <*> combo <*> session closed for user <*>,17
+1277,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+1278,Jul <*> <*> combo <*> session closed for user <*>,17
+1279,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+1280,Jul <*> <*> combo <*> session closed for user <*>,17
+1281,Jul <*> <*> combo logrotate: ALERT exited abnormally with [1],18
+1282,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+1283,Jul <*> <*> combo <*> session closed for user <*>,17
+1284,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1285,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1286,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1287,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1288,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1289,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1290,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1291,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1292,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1293,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1294,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1295,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1296,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1297,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1298,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1299,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1300,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1301,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1302,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+1303,Jul <*> <*> combo <*> session closed for user <*>,17
+1304,Jul <*> <*> combo logrotate: ALERT exited abnormally with [1],18
+1305,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+1306,Jul <*> <*> combo <*> session closed for user <*>,17
+1307,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1308,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1309,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1310,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1311,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1312,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1313,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1314,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1315,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1316,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1317,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1318,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1319,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1320,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1321,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1322,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1323,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1324,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1325,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1326,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1327,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1328,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1329,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+1330,Jul <*> <*> combo <*> session closed for user <*>,17
+1331,Jul <*> <*> combo logrotate: ALERT exited abnormally with [1],18
+1332,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+1333,Jul <*> <*> combo <*> session closed for user <*>,17
+1334,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1335,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1336,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1337,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1338,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1339,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1340,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1341,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1342,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1343,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1344,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1345,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1346,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1347,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1348,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1349,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1350,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1351,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1352,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1353,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1354,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1355,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1356,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1357,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1358,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1359,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+1360,Jul <*> <*> combo <*> session closed for user <*>,17
+1361,Jul <*> <*> combo cups: cupsd <*> succeeded,22
+1362,Jul <*> <*> combo cups: cupsd <*> succeeded,22
+1363,Jul <*> <*> combo syslogd 1.4.1: restart.,23
+1364,Jul <*> <*> combo logrotate: ALERT exited abnormally with [1],18
+1365,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+1366,Jul <*> <*> combo <*> session closed for user <*>,17
+1367,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1368,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1369,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1370,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1371,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1372,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1373,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1374,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1375,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1376,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1377,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1378,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1379,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1380,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1381,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1382,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1383,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1384,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1385,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1386,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1387,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1388,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1389,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1390,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1391,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1392,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1393,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1394,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1395,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1396,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1397,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1398,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1399,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1400,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1401,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1402,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1403,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1404,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1405,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1406,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1407,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1408,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1409,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1410,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1411,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1412,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1413,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1414,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1415,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1416,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1417,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1418,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1419,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1420,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1421,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1422,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1423,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1424,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1425,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1426,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1427,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1428,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1429,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1430,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1431,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1432,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1433,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1434,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1435,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1436,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1437,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1438,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1439,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1440,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1441,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1442,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1443,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1444,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1445,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1446,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1447,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1448,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1449,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1450,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1451,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1452,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1453,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1454,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1455,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1456,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1457,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1458,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1459,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1460,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1461,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1462,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1463,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1464,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1465,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1466,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1467,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1468,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1469,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1470,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1471,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1472,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1473,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1474,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1475,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1476,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1477,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1478,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1479,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1480,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1481,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1482,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1483,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1484,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1485,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1486,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1487,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1488,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1489,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1490,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1491,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1492,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1493,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1494,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1495,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1496,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1497,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1498,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1499,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1500,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1501,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1502,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1503,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1504,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1505,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1506,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1507,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1508,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1509,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1510,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1511,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1512,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1513,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1514,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1515,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1516,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1517,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1518,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1519,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1520,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1521,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1522,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1523,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1524,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1525,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1526,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1527,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1528,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1529,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1530,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1531,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1532,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1533,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1534,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1535,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1536,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1537,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1538,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1539,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1540,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1541,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1542,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1543,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1544,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1545,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1546,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1547,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1548,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1549,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1550,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1551,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1552,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1553,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1554,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1555,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1556,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1557,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1558,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1559,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1560,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1561,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1562,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1563,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1564,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1565,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1566,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1567,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1568,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+1569,Jul <*> <*> combo <*> session closed for user <*>,17
+1570,Jul <*> <*> combo logrotate: ALERT exited abnormally with [1],18
+1571,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+1572,Jul <*> <*> combo <*> session closed for user <*>,17
+1573,Jul <*> <*> combo <*> check pass; user unknown,20
+1574,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 <*> ruser= <*>,21
+1575,Jul <*> <*> combo <*> check pass; user unknown,20
+1576,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 <*> ruser= <*>,21
+1577,Jul <*> <*> combo <*> check pass; user unknown,20
+1578,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 <*> ruser= <*>,21
+1579,Jul <*> <*> combo <*> check pass; user unknown,20
+1580,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 <*> ruser= <*>,21
+1581,Jul <*> <*> combo <*> check pass; user unknown,20
+1582,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 <*> ruser= <*>,21
+1583,Jul <*> <*> combo <*> check pass; user unknown,20
+1584,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 <*> ruser= <*>,21
+1585,Jul <*> <*> combo <*> check pass; user unknown,20
+1586,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 <*> ruser= <*>,21
+1587,Jul <*> <*> combo <*> check pass; user unknown,20
+1588,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 <*> ruser= <*>,21
+1589,Jul <*> <*> combo <*> check pass; user unknown,20
+1590,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 <*> ruser= <*>,21
+1591,Jul <*> <*> combo <*> check pass; user unknown,20
+1592,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 <*> ruser= <*>,21
+1593,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+1594,Jul <*> <*> combo <*> session closed for user <*>,17
+1595,Jul <*> <*> combo logrotate: ALERT exited abnormally with [1],18
+1596,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+1597,Jul <*> <*> combo <*> session closed for user <*>,17
+1598,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1599,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1600,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1601,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1602,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1603,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1604,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1605,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1606,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1607,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1608,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+1609,Jul <*> <*> combo <*> session closed for user <*>,17
+1610,Jul <*> <*> combo logrotate: ALERT exited abnormally with [1],18
+1611,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+1612,Jul <*> <*> combo <*> session closed for user <*>,17
+1613,Jul <*> <*> combo <*> check pass; user unknown,20
+1614,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 <*> ruser= <*>,21
+1615,Jul <*> <*> combo <*> check pass; user unknown,20
+1616,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 <*> ruser= <*>,21
+1617,Jul <*> <*> combo <*> check pass; user unknown,20
+1618,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 <*> ruser= <*>,21
+1619,Jul <*> <*> combo <*> check pass; user unknown,20
+1620,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 <*> ruser= <*>,21
+1621,Jul <*> <*> combo <*> check pass; user unknown,20
+1622,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 <*> ruser= <*>,21
+1623,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1624,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1625,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1626,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1627,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+1628,Jul <*> <*> combo <*> session closed for user <*>,17
+1629,Jul <*> <*> combo logrotate: ALERT exited abnormally with [1],18
+1630,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+1631,Jul <*> <*> combo <*> session closed for user <*>,17
+1632,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1633,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1634,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1635,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1636,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1637,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1638,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1639,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1640,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1641,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1642,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1643,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1644,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1645,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1646,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1647,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1648,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1649,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1650,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1651,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1652,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1653,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1654,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1655,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1656,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1657,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+1658,Jul <*> <*> combo <*> session closed for user <*>,17
+1659,Jul <*> <*> combo logrotate: ALERT exited abnormally with [1],18
+1660,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+1661,Jul <*> <*> combo <*> session closed for user <*>,17
+1662,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1663,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1664,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1665,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1666,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1667,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1668,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1669,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1670,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1671,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1672,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1673,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1674,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1675,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1676,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1677,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1678,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1679,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1680,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1681,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1682,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1683,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1684,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1685,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1686,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1687,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1688,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1689,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1690,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1691,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1692,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1693,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1694,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1695,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1696,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1697,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1698,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1699,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1700,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1701,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1702,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1703,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1704,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1705,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1706,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1707,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1708,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+1709,Jul <*> <*> combo <*> session closed for user <*>,17
+1710,Jul <*> <*> combo logrotate: ALERT exited abnormally with [1],18
+1711,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+1712,Jul <*> <*> combo <*> session closed for user <*>,17
+1713,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1714,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1715,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1716,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1717,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1718,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1719,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1720,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1721,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1722,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1723,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1724,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1725,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1726,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1727,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1728,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1729,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1730,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1731,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1732,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1733,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1734,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1735,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1736,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1737,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1738,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1739,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1740,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1741,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1742,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1743,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1744,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1745,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1746,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1747,"Jul 24 02:38:23 combo ftpd[16781]: ANONYMOUS FTP LOGIN FROM 84.102.20.2, (anonymous)",29
+1748,"Jul 24 02:38:23 combo <*> ANONYMOUS FTP LOGIN FROM 84.102.20.2, (anonymous)",29
+1749,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+1750,Jul <*> <*> combo <*> session closed for user <*>,17
+1751,Jul <*> <*> combo cups: cupsd <*> succeeded,22
+1752,Jul <*> <*> combo cups: cupsd <*> succeeded,22
+1753,Jul <*> <*> combo syslogd 1.4.1: restart.,23
+1754,Jul <*> <*> combo logrotate: ALERT exited abnormally with [1],18
+1755,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+1756,Jul <*> <*> combo <*> session closed for user <*>,17
+1757,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1758,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1759,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1760,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1761,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1762,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1763,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1764,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1765,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1766,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1767,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1768,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1769,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1770,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1771,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1772,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1773,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1774,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1775,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1776,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1777,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1778,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1779,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1780,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1781,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+1782,Jul <*> <*> combo <*> session closed for user <*>,17
+1783,Jul <*> <*> combo logrotate: ALERT exited abnormally with [1],18
+1784,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+1785,Jul <*> <*> combo <*> session closed for user <*>,17
+1786,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1787,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1788,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1789,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1790,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1791,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1792,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1793,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1794,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1795,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1796,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1797,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1798,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1799,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1800,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1801,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1802,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1803,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1804,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1805,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1806,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1807,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1808,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1809,Jul 25 12:09:06 combo named[2306]: notify question section contains no SOA,30
+1810,Jul 25 <*> combo named[2306]: notify question section contains no SOA,30
+1811,Jul 25 <*> combo named[2306]: notify question section contains no SOA,30
+1812,Jul 25 <*> combo named[2306]: notify question section contains no SOA,30
+1813,Jul 25 <*> combo named[2306]: notify question section contains no SOA,30
+1814,Jul 25 <*> combo named[2306]: notify question section contains no SOA,30
+1815,Jul 25 <*> combo named[2306]: notify question section contains no SOA,30
+1816,Jul 25 <*> combo named[2306]: notify question section contains no SOA,30
+1817,Jul 25 <*> combo named[2306]: notify question section contains no SOA,30
+1818,Jul 25 <*> combo named[2306]: notify question section contains no SOA,30
+1819,Jul 25 <*> combo named[2306]: notify question section contains no SOA,30
+1820,Jul 25 <*> combo named[2306]: notify question section contains no SOA,30
+1821,Jul 25 <*> combo named[2306]: notify question section contains no SOA,30
+1822,Jul 25 <*> combo named[2306]: notify question section contains no SOA,30
+1823,Jul 25 <*> combo named[2306]: notify question section contains no SOA,30
+1824,Jul 25 <*> combo named[2306]: notify question section contains no SOA,30
+1825,Jul 25 23:23:13 combo ftpd[26463]: getpeername (ftpd): Transport endpoint is not connected,31
+1826,Jul 25 23:23:13 combo <*> getpeername (ftpd): Transport endpoint is not connected,31
+1827,Jul 25 23:23:13 combo xinetd[26482]: warning: can't get client address: Connection reset by peer,32
+1828,Jul 25 23:23:13 combo <*> getpeername (ftpd): Transport endpoint is not connected,31
+1829,Jul 25 23:23:13 combo <*> warning: can't get client address: Connection reset by peer,32
+1830,Jul 25 23:23:13 combo <*> getpeername (ftpd): Transport endpoint is not connected,31
+1831,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1832,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1833,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1834,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1835,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1836,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1837,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1838,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1839,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1840,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1841,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1842,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1843,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1844,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1845,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1846,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1847,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1848,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1849,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1850,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+1851,Jul <*> <*> combo <*> session closed for user <*>,17
+1852,Jul <*> <*> combo logrotate: ALERT exited abnormally with [1],18
+1853,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+1854,Jul <*> <*> combo <*> session closed for user <*>,17
+1855,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1856,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1857,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1858,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1859,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1860,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1861,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1862,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1863,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1864,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1865,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1866,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1867,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1868,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1869,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1870,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1871,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1872,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1873,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1874,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1875,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1876,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1877,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1878,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1879,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1880,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1881,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1882,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1883,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1884,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1885,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1886,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1887,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1888,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1889,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1890,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1891,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1892,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1893,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1894,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1895,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1896,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1897,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1898,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1899,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1900,Jul <*> <*> combo <*> authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= <*> <*>,15
+1901,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+1902,Jul <*> <*> combo <*> session closed for user <*>,17
+1903,Jul <*> <*> combo logrotate: ALERT exited abnormally with [1],18
+1904,Jul <*> <*> combo <*> session opened for user <*> by <*>,16
+1905,Jul <*> <*> combo <*> session closed for user <*>,17
+1906,Jul <*> <*> combo <*> connection from <*> <*> at <*> Jul <*> <*> 2005,19
+1907,Jul <*> <*> combo syslogd 1.4.1: restart.,23
+1908,Jul 27 14:41:57 combo syslog: syslogd startup succeeded,33
+1909,"Jul 27 14:41:57 combo kernel: klogd 1.4.1, log source = /proc/kmsg started.",34
+1910,Jul 27 14:41:57 combo kernel: Linux version 2.6.5-1.358 (bhcompile@bugs.build.redhat.com) (gcc version 3.3.3 20040412 (Red Hat Linux 3.3.3-7)) #1 Sat May 8 09:04:50 EDT 2004,35
+1911,Jul 27 14:41:57 combo kernel: BIOS-provided physical RAM map:,36
+1912,Jul 27 14:41:57 combo kernel: BIOS-e820: 0000000000000000 - 00000000000a0000 (usable),37
+1913,Jul 27 14:41:57 combo kernel: BIOS-e820: <*> - <*> <*>,37
+1914,Jul 27 14:41:57 combo kernel: BIOS-e820: <*> - <*> <*>,37
+1915,Jul 27 14:41:57 combo kernel: BIOS-e820: <*> - <*> <*>,37
+1916,Jul 27 14:41:57 combo kernel: BIOS-e820: <*> - <*> <*>,37
+1917,Jul 27 14:41:57 combo <*> <*> <*> <*>,33
+1918,Jul 27 14:41:57 combo <*> <*> <*> <*>,33
+1919,Jul 27 14:41:57 combo <*> <*> <*> <*>,33
+1920,Jul 27 14:41:57 combo <*> <*> <*> <*>,33
+1921,Jul 27 14:41:57 combo kernel: <*> <*> <*> <*> <*>,37
+1922,"Jul 27 14:41:57 combo kernel: DMA zone: 4096 pages, LIFO batch:1",38
+1923,"Jul 27 14:41:57 combo kernel: <*> zone: <*> pages, LIFO <*>",38
+1924,Jul 27 14:41:57 combo <*> <*> <*> <*>,33
+1925,"Jul 27 14:41:57 combo kernel: <*> zone: <*> pages, LIFO <*>",38
+1926,Jul 27 14:41:57 combo <*> <*> <*> <*>,33
+1927,Jul 27 14:41:57 combo kernel: ACPI disabled because your bios is from 2000 and too old,39
+1928,Jul 27 14:41:57 combo kernel: <*> <*> <*> <*> <*> <*>,38
+1929,Jul 27 14:41:57 combo <*> <*> <*> <*>,33
+1930,Jul 27 14:41:57 combo kernel: <*> <*> <*> <*> <*> <*> <*>,34
+1931,Jul 27 14:41:57 combo kernel: <*> <*> <*> <*> <*>,37
+1932,Jul 27 14:41:57 combo kernel: Initializing CPU#0,40
+1933,Jul 27 14:41:57 combo kernel: <*> <*> <*> <*> <*>,37
+1934,Jul 27 14:41:57 combo <*> <*> <*> <*>,33
+1935,Jul 27 14:41:57 combo kernel: PID hash table entries: 512 (order 9: 4096 bytes),41
+1936,Jul 27 14:41:57 combo kernel: <*> <*> <*> <*>,36
+1937,Jul 27 14:41:57 combo <*> <*> <*> <*>,33
+1938,Jul 27 14:41:57 combo kernel: <*> <*> <*> <*> <*>,37
+1939,Jul 27 14:41:58 combo nfslock: rpc.statd startup succeeded,42
+1940,Jul 27 <*> combo kernel: <*> <*> <*> <*>,36
+1941,"Jul 27 14:41:58 combo kernel: Memory: 125312k/129720k available (1540k kernel code, 3860k reserved, 599k data, 144k init, 0k highmem)",43
+1942,Jul 27 <*> combo kernel: <*> <*> <*> <*> <*>,37
+1943,Jul 27 <*> combo kernel: <*> <*> <*> <*>,36
+1944,Jul 27 <*> combo kernel: <*> <*>,40
+1945,Jul 27 <*> combo kernel: <*> <*> <*> <*> <*>,37
+1946,"Jul 27 14:41:58 combo kernel: There is already a security framework initialized, register_security failed.",44
+1947,Jul 27 14:41:58 combo kernel: Failure registering capabilities with the kernel,45
+1948,Jul 27 <*> combo kernel: <*> <*> <*> <*> <*>,37
+1949,Jul 27 14:41:58 combo <*> <*> <*> <*>,42
+1950,Jul 27 14:41:58 combo <*> <*> <*> <*>,42
+1951,"Jul 27 14:41:58 combo kernel: Dentry cache hash table entries: 16384 (order: 4, 65536 bytes)",46
+1952,Jul 27 <*> combo kernel: <*> hash table entries: <*> <*> <*> <*> bytes),41
+1953,Jul 27 <*> combo kernel: <*> hash table entries: <*> <*> <*> <*> bytes),41
+1954,"Jul 27 14:41:58 combo kernel: CPU: L1 I cache: 16K, L1 D cache: 16K",47
+1955,Jul 27 <*> combo kernel: <*> <*> <*> <*>,36
+1956,Jul 27 <*> combo kernel: <*> <*> <*> <*> <*>,37
+1957,Jul 27 14:41:58 combo kernel: Intel machine check reporting enabled on CPU#0.,48
+1958,Jul 27 14:41:58 combo kernel: <*> <*> <*> <*> <*> <*> <*>,48
+1959,Jul 27 14:41:58 combo kernel: <*> <*> <*> <*> <*> <*> <*>,48
+1960,Jul 27 14:41:58 combo kernel: <*> <*> <*> <*> <*> <*> <*>,48
+1961,Jul 27 <*> combo kernel: <*> <*> <*> <*>,36
+1962,Jul 27 14:41:58 combo random: Initializing random number generator: succeeded,49
+1963,Jul 27 <*> combo kernel: <*> <*> <*> <*> <*>,37
+1964,Jul 27 <*> combo kernel: <*> <*> <*> <*> <*>,37
+1965,"Jul 27 14:41:58 combo kernel: PCI: PCI BIOS revision 2.10 entry at 0xfc0ce, last bus=1",50
+1966,Jul 27 <*> combo kernel: <*> <*> <*> <*> <*>,37
+1967,Jul 27 14:41:58 combo <*> <*> <*> <*>,42
+1968,Jul 27 <*> combo kernel: <*> <*> <*> <*>,36
+1969,Jul 27 14:41:58 combo <*> <*> <*> <*>,42
+1970,Jul 27 14:41:58 combo kernel: Linux Plug and Play Support v0.97 (c) Adam Belay,51
+1971,Jul 27 14:41:58 combo <*> <*> <*> <*>,42
+1972,Jul 27 <*> combo kernel: <*> <*> <*> <*> <*>,37
+1973,Jul 27 <*> combo kernel: <*> <*> <*> <*> <*>,37
+1974,Jul 27 14:41:58 combo kernel: ACPI: ACPI tables contain no PCI IRQ routing entries,52
+1975,Jul 27 14:41:59 combo kernel: PCI: Invalid ACPI-PCI IRQ routing table,53
+1976,Jul 27 <*> combo kernel: <*> <*> <*> <*>,36
+1977,Jul 27 14:41:59 combo kernel: PCI: <*> <*> <*> <*> <*>,53
+1978,Jul 27 <*> combo kernel: <*> <*> <*> <*>,36
+1979,Jul 27 14:41:59 combo kernel: PCI: Using IRQ router PIIX/ICH [8086/2410] at 0000:00:1f.0,54
+1980,Jul 27 14:41:59 combo kernel: apm: BIOS version 1.2 Flags 0x03 (Driver version 1.16ac),55
+1981,Jul 27 <*> combo kernel: <*> <*> <*> <*> <*>,37
+1982,Jul 27 14:41:54 combo sysctl: kernel.core_uses_pid = 1,56
+1983,Jul 27 14:41:59 combo hcid[1690]: HCI daemon ver 2.4 started,57
+1984,Jul 27 14:41:59 combo bluetooth: hcid startup succeeded,58
+1985,Jul 27 <*> combo kernel: <*> <*>,40
+1986,Jul 27 14:41:54 combo network: Setting network parameters: succeeded,59
+1987,Jul 27 14:41:59 combo bluetooth: <*> startup succeeded,58
+1988,Jul 27 14:41:59 combo <*> <*> <*> <*>,58
+1989,Jul 27 <*> combo kernel: <*> <*> <*> <*> <*>,37
+1990,Jul 27 <*> combo <*> <*> <*> <*> <*> succeeded,49
+1991,Jul 27 <*> combo kernel: <*> <*> <*> <*>,36
+1992,Jul 27 <*> combo kernel: <*> hash table entries: <*> <*> <*> <*> bytes),41
+1993,Jul 27 <*> combo kernel: <*> <*> <*> <*>,36
+1994,Jul 27 14:41:59 combo <*> <*> <*> <*>,58
+1995,Jul 27 14:41:59 combo kernel: pci_hotplug: PCI Hot Plug PCI Core version: 0.5,60
+1996,Jul 27 <*> combo kernel: <*> <*> <*> <*> <*>,37
+1997,Jul 27 14:42:00 combo kernel: isapnp: No Plug & Play device found,61
+1998,Jul 27 <*> combo kernel: <*> <*> <*> <*> <*>,37
+1999,Jul 27 14:42:00 combo kernel: <*> <*> <*> <*> <*> <*> <*>,61

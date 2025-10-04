@@ -1,0 +1,11 @@
+EventId,EventTemplate
+S23,EventID 23 Image=<*> TargetFilename=<*>
+S3,EventID 3 Image=<*> DestinationIp=<*> DestinationPort=<*> Protocol=<*>
+S7,EventID 7 Image=<*> ImageLoaded=<*>
+S10,EventID 10 SourceImage=<*> TargetImage=<*> GrantedAccess=<*>
+S1,EventID 1 Image=<*> CommandLine=<*> User=<*>
+S13,EventID 13 TargetObject=<*> Details=<*> UtcTime=<*>
+S18,EventID 18 UtcTime=<*>
+S17,EventID 17 UtcTime=<*>
+S12,EventID 12 TargetObject=<*> UtcTime=<*>
+S11,EventID 11

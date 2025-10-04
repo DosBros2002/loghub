@@ -1,0 +1,69 @@
+ClusterId,Template,Count
+1,syscall=close process=panel-16-pulsea status=success,3792
+10,syscall=security_socket_create process=bombardier status=success,1387
+11,syscall=socket process=bombardier status=error,1354
+12,syscall=security_socket_connect process=bombardier status=success,1276
+13,syscall=connect process=bombardier status=success,1271
+6,syscall=security_file_open process=Thunar status=success,1244
+3,syscall=openat process=Thunar status=error,908
+19,syscall=openat process=xfce4-panel-gen status=success,451
+20,syscall=stat process=xfce4-panel-gen status=success,290
+2,syscall=access process=Thunar status=success,246
+5,syscall=lstat process=Thunar status=success,246
+23,syscall=prctl process=ip status=error,192
+7,syscall=close process=Socket Thread status=success,186
+4,syscall=cap_capable process=Thunar status=success,184
+9,syscall=getsockname process=bombardier status=success,139
+45,syscall=stat process=dbus-daemon status=success,139
+27,syscall=security_file_open process=Cache2 I/O status=success,138
+28,syscall=openat process=Cache2 I/O status=error,138
+14,syscall=clone process=panel-15-genmon status=error,136
+16,syscall=security_bprm_check process=panel-15-genmon status=success,133
+26,syscall=sched_process_exit process=ip status=success,129
+18,syscall=access process=xfce4-panel-gen status=error,108
+17,syscall=sched_process_exec process=xfce4-panel-gen status=success,99
+15,syscall=execve process=panel-15-genmon status=success,99
+25,syscall=bind process=ip status=success,66
+22,syscall=fstat process=grep status=success,64
+33,syscall=close process=DNS Res~ver #17 status=success,63
+8,syscall=access process=Cache2 I/O status=error,59
+62,syscall=prctl process=(spatcher) status=success,49
+37,syscall=connect process=DNS Res~ver #17 status=success,34
+21,syscall=close process=xfce4-panel-gen status=error,32
+24,syscall=socket process=ip status=success,32
+30,syscall=socket process=DNS Res~ver #17 status=error,27
+29,syscall=security_socket_create process=DNS Res~ver #17 status=success,27
+36,syscall=security_socket_connect process=DNS Res~ver #17 status=success,25
+38,syscall=security_socket_create process=Socket Thread status=success,24
+32,syscall=getsockname process=DNS Res~ver #17 status=success,23
+42,syscall=memfd_create process=TaskCon~read #0 status=error,17
+43,syscall=dup process=Web Content status=error,17
+39,syscall=socket process=Socket Thread status=error,16
+34,syscall=security_file_open process=DNS Res~ver #17 status=success,15
+35,syscall=openat process=DNS Res~ver #17 status=error,15
+40,syscall=security_socket_connect process=Socket Thread status=success,14
+41,syscall=connect process=Socket Thread status=error,14
+44,syscall=getdents64 process=dbus-daemon status=error,12
+31,syscall=bind process=DNS Res~ver #17 status=success,11
+46,syscall=getsockname process=Socket Thread status=success,6
+57,syscall=access process=systemd-journal status=success,5
+51,syscall=security_inode_unlink process=Cache2 I/O status=success,4
+63,syscall=close_range process=(spatcher) status=success,4
+47,syscall=fstat process=Web Content status=success,4
+52,syscall=unlink process=Cache2 I/O status=success,4
+68,syscall=getdents64 process=nm-dispatcher status=error,4
+55,syscall=clone3 process=docker status=error,4
+60,syscall=connect process=NetworkManager status=success,3
+48,syscall=sched_process_exit process=IndexedDB #25 status=success,2
+49,syscall=security_socket_bind process=Socket Thread status=success,2
+50,syscall=bind process=Socket Thread status=success,2
+58,syscall=getdents64 process=systemd-journal status=error,2
+54,syscall=prctl process=SSL Cert #26 status=success,2
+66,syscall=accept4 process=systemd-journal status=error,2
+65,syscall=security_socket_accept process=systemd-journal status=success,2
+64,syscall=dup3 process=(spatcher) status=success,2
+53,syscall=clone3 process=Socket Thread status=error,1
+59,syscall=security_socket_bind process=NetworkManager status=success,1
+56,syscall=sched_process_exit process=DNS Res~ver #18 status=success,1
+61,syscall=symlink process=systemd status=success,1
+67,syscall=connect process=systemd status=error,1

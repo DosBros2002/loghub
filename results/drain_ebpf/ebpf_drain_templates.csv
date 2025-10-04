@@ -1,0 +1,187 @@
+EventId,EventTemplate
+E1,event=close <*> return=0 <*>
+E2,event=close <*> return=0 <*>
+E3,event=access process=Thunar <*> class=Normal
+E4,event=access process=Thunar <*> class=Normal
+E5,event=openat process=Thunar <*> class=Normal
+E6,event=openat process=Thunar <*> class=Normal
+E7,event=cap_capable process=Thunar return=0 class=Normal
+E8,event=cap_capable process=Thunar return=0 class=Normal
+E9,event=lstat process=Thunar return=0 class=Normal
+E10,event=lstat process=Thunar return=0 class=Normal
+E11,event=security_file_open process=Thunar return=0 class=Normal
+E12,event=security_file_open process=Thunar return=0 class=Normal
+E13,event=close process=Thunar return=0 class=Normal
+E14,event=close process=Thunar return=0 class=Normal
+E15,event=security_file_open <*> return=0 <*>
+E16,event=security_file_open <*> return=0 <*>
+E17,event=openat process=panel-13-cpugra return=10 <*>
+E18,event=openat process=panel-13-cpugra return=10 <*>
+E19,event=close process=Socket Thread return=0 <*>
+E20,event=close process=Socket Thread return=0 <*>
+E21,event=access process=Cache2 I/O <*> <*>
+E22,event=access process=Cache2 I/O <*> <*>
+E23,event=getsockname process=bombardier return=0 <*>
+E24,event=getsockname process=bombardier return=0 <*>
+E25,event=close process=bombardier return=0 <*>
+E26,event=close process=bombardier return=0 <*>
+E27,event=security_socket_create process=bombardier return=0 <*>
+E28,event=security_socket_create process=bombardier return=0 <*>
+E29,event=socket process=bombardier <*> <*>
+E30,event=socket process=bombardier <*> <*>
+E31,event=security_socket_connect process=bombardier return=0 <*>
+E32,event=security_socket_connect process=bombardier return=0 <*>
+E33,event=connect process=bombardier <*> <*>
+E34,event=connect process=bombardier <*> <*>
+E35,event=clone <*> <*> class=Normal
+E36,event=clone <*> <*> class=Normal
+E37,event=execve <*> return=0 <*>
+E38,event=execve <*> return=0 <*>
+E39,event=security_bprm_check <*> return=0 <*>
+E40,event=security_bprm_check <*> return=0 <*>
+E41,event=sched_process_exec process=xfce4-panel-gen return=0 <*>
+E42,event=sched_process_exec process=xfce4-panel-gen return=0 <*>
+E43,event=access process=xfce4-panel-gen return=-2 <*>
+E44,event=access process=xfce4-panel-gen return=-2 <*>
+E45,event=openat process=xfce4-panel-gen return=0 <*>
+E46,event=openat process=xfce4-panel-gen return=0 <*>
+E47,event=stat process=xfce4-panel-gen <*> <*>
+E48,event=stat process=xfce4-panel-gen <*> <*>
+E49,event=close process=xfce4-panel-gen <*> <*>
+E50,event=close process=xfce4-panel-gen <*> <*>
+E51,event=sched_process_exec process=grep return=0 <*>
+E52,event=sched_process_exec process=grep return=0 <*>
+E53,event=access process=grep return=-2 <*>
+E54,event=access process=grep return=-2 <*>
+E55,event=security_file_open process=grep return=0 <*>
+E56,event=security_file_open process=grep return=0 <*>
+E57,event=openat process=grep <*> <*>
+E58,event=openat process=grep <*> <*>
+E59,event=close process=grep return=0 <*>
+E60,event=close process=grep return=0 <*>
+E61,event=sched_process_exec process=ip return=0 <*>
+E62,event=sched_process_exec process=ip return=0 <*>
+E63,event=access process=ip return=-2 <*>
+E64,event=access process=ip return=-2 <*>
+E65,event=security_file_open process=ip return=0 <*>
+E66,event=security_file_open process=ip return=0 <*>
+E67,event=openat process=ip return=0 <*>
+E68,event=openat process=ip return=0 <*>
+E69,event=close process=ip return=0 <*>
+E70,event=close process=ip return=0 <*>
+E71,event=fstat process=grep return=0 <*>
+E72,event=fstat process=grep return=0 <*>
+E73,event=prctl process=ip <*> <*>
+E74,event=prctl process=ip <*> <*>
+E75,event=security_socket_create process=ip return=0 <*>
+E76,event=security_socket_create process=ip return=0 <*>
+E77,event=socket process=ip <*> <*>
+E78,event=socket process=ip <*> <*>
+E79,event=bind process=ip return=0 <*>
+E80,event=bind process=ip return=0 <*>
+E81,event=getsockname process=ip return=0 <*>
+E82,event=getsockname process=ip return=0 <*>
+E83,event=cap_capable process=ip return=0 <*>
+E84,event=cap_capable process=ip return=0 <*>
+E85,event=sched_process_exit process=ip return=0 <*>
+E86,event=sched_process_exit process=ip return=0 <*>
+E87,event=sched_process_exit process=grep return=0 <*>
+E88,event=sched_process_exit process=grep return=0 <*>
+E89,event=sched_process_exit process=xfce4-panel-gen return=0 <*>
+E90,event=sched_process_exit process=xfce4-panel-gen return=0 <*>
+E91,event=security_file_open process=Cache2 I/O return=0 <*>
+E92,event=security_file_open process=Cache2 I/O return=0 <*>
+E93,event=openat process=Cache2 I/O <*> <*>
+E94,event=openat process=Cache2 I/O <*> <*>
+E95,event=close process=Cache2 I/O return=0 <*>
+E96,event=close process=Cache2 I/O return=0 <*>
+E97,event=security_socket_create process=DNS Res~ver <*> return=0 <*>
+E98,event=security_socket_create process=DNS Res~ver <*> return=0 <*>
+E99,event=socket process=DNS Res~ver <*> <*> <*>
+E100,event=socket process=DNS Res~ver <*> <*> <*>
+E101,event=bind process=DNS Res~ver <*> return=0 <*>
+E102,event=bind process=DNS Res~ver <*> return=0 <*>
+E103,event=getsockname process=DNS Res~ver <*> return=0 <*>
+E104,event=getsockname process=DNS Res~ver <*> return=0 <*>
+E105,event=close process=DNS Res~ver <*> return=0 <*>
+E106,event=close process=DNS Res~ver <*> return=0 <*>
+E107,event=security_file_open process=DNS Res~ver <*> return=0 <*>
+E108,event=security_file_open process=DNS Res~ver <*> return=0 <*>
+E109,event=openat process=DNS Res~ver <*> <*> <*>
+E110,event=openat process=DNS Res~ver <*> <*> <*>
+E111,event=security_socket_connect process=DNS Res~ver <*> return=0 <*>
+E112,event=security_socket_connect process=DNS Res~ver <*> return=0 <*>
+E113,event=connect process=DNS Res~ver <*> return=0 <*>
+E114,event=connect process=DNS Res~ver <*> return=0 <*>
+E115,event=security_socket_create process=Socket Thread return=0 <*>
+E116,event=security_socket_create process=Socket Thread return=0 <*>
+E117,event=socket process=Socket Thread <*> <*>
+E118,event=socket process=Socket Thread <*> <*>
+E119,event=security_socket_connect process=Socket Thread return=0 <*>
+E120,event=security_socket_connect process=Socket Thread return=0 <*>
+E121,event=connect process=Socket Thread return=-115 <*>
+E122,event=connect process=Socket Thread return=-115 <*>
+E123,event=memfd_create process=TaskCon~read <*> <*> <*>
+E124,event=memfd_create process=TaskCon~read <*> <*> <*>
+E125,event=dup process=Web Content <*> class=Normal
+E126,event=dup process=Web Content <*> class=Normal
+E127,event=close process=IPC I/O Child return=0 <*>
+E128,event=close process=IPC I/O Child return=0 <*>
+E129,event=close process=Web Content return=0 class=Normal
+E130,event=close process=Web Content return=0 class=Normal
+E131,event=close process=Compositor return=0 <*>
+E132,event=close process=Compositor return=0 <*>
+E133,event=clone <*> <*> class=Attack
+E134,event=clone <*> <*> class=Attack
+E135,event=access process=vminfo return=-2 class=Normal
+E136,event=access process=vminfo return=-2 class=Normal
+E137,event=security_file_open process=vminfo return=0 class=Normal
+E138,event=security_file_open process=vminfo return=0 class=Normal
+E139,event=openat process=vminfo return=4 class=Normal
+E140,event=openat process=vminfo return=4 class=Normal
+E141,event=openat process=dbus-daemon <*> class=Normal
+E142,event=openat process=dbus-daemon <*> class=Normal
+E143,event=security_file_open process=dbus-daemon return=0 class=Normal
+E144,event=security_file_open process=dbus-daemon return=0 class=Normal
+E145,event=getdents64 process=dbus-daemon <*> class=Normal
+E146,event=getdents64 process=dbus-daemon <*> class=Normal
+E147,event=stat process=dbus-daemon return=0 class=Normal
+E148,event=stat process=dbus-daemon return=0 class=Normal
+E149,event=close process=dbus-daemon return=0 class=Normal
+E150,event=close process=dbus-daemon return=0 class=Normal
+E151,event=close process=vminfo return=0 class=Normal
+E152,event=close process=vminfo return=0 class=Normal
+E153,event=security_socket_create process=vminfo return=0 class=Normal
+E154,event=security_socket_create process=vminfo return=0 class=Normal
+E155,event=socket process=vminfo return=4 class=Normal
+E156,event=socket process=vminfo return=4 class=Normal
+E157,event=getsockname process=Socket Thread return=0 <*>
+E158,event=getsockname process=Socket Thread return=0 <*>
+E159,event=security_socket_create process=Web Content return=0 class=Normal
+E160,event=security_socket_create process=Web Content return=0 class=Normal
+E161,event=security_file_open process=FS Broker 5390 return=0 class=Normal
+E162,event=security_file_open process=FS Broker 5390 return=0 class=Normal
+E163,event=openat process=FS Broker 5390 <*> class=Normal
+E164,event=openat process=FS Broker 5390 <*> class=Normal
+E165,event=close process=FS Broker 5390 return=0 class=Normal
+E166,event=close process=FS Broker 5390 return=0 class=Normal
+E167,event=fstat process=Web Content return=0 class=Normal
+E168,event=fstat process=Web Content return=0 class=Normal
+E169,event=sched_process_exit process=IndexedDB <*> return=0 class=Normal
+E170,event=sched_process_exit process=IndexedDB <*> return=0 class=Normal
+E171,event=security_socket_bind process=Socket Thread return=0 class=Normal
+E172,event=security_socket_bind process=Socket Thread return=0 class=Normal
+E173,event=bind process=Socket Thread return=0 class=Normal
+E174,event=bind process=Socket Thread return=0 class=Normal
+E175,event=security_inode_unlink process=Cache2 I/O return=0 class=Normal
+E176,event=security_inode_unlink process=Cache2 I/O return=0 class=Normal
+E177,event=unlink process=Cache2 I/O return=0 class=Normal
+E178,event=unlink process=Cache2 I/O return=0 class=Normal
+E179,event=clone3 process=Socket Thread return=11575 class=Attack
+E180,event=clone3 process=Socket Thread return=11575 class=Attack
+E181,event=prctl process=SSL Cert #26 return=0 class=Attack
+E182,event=prctl process=SSL Cert #26 return=0 class=Attack
+E183,event=cap_capable process=timesync return=0 class=Normal
+E184,event=cap_capable process=timesync return=0 class=Normal
+E185,event=clone process=bombardier <*> class=Attack
+E186,event=clone process=bombardier <*> class=Attack
